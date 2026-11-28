@@ -107,6 +107,8 @@ Ferramentas que outras pessoas usem de fato, com documento de produto (PRD), mé
 - [ ] **Organizador de finanças compartilhadas para repúblicas**: divide as contas, mostra quem deve para quem e guarda o histórico mensal.
 - [ ] **Calculadora de orçamento de projeto para o escritório IGA**: área, tipo de projeto e etapas, usada no atendimento. O cliente já existe, então há feedback real.
 
+- [ ] **SaaS para pequenos proprietários de imóveis**: cobrança, reajuste, contratos, vistorias, fluxo de caixa por imóvel e aluguel por temporada. Funcionalidades em [`SAAS_IMOVEIS.md`](SAAS_IMOVEIS.md).
+
 ### Fechamento mensal automatizado
 
 Versão pública do trabalho do estágio, com dados sintéticos.
